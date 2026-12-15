@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Realtime Myanmar market prices - Myanmar currency exchange rates updated in realtime.">
+    <meta property="og:title" content="Myan Market - Currency Prices">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="icon.png">
+    <meta property="og:url" content="http://www.myanmarket.site/currency.html">
+    <meta property="og:description" content="You can track realtime price of gold, currency, petrol and diseal and vegetable">
+    <meta property="og:locale" content="en_US">
+    <title>Currency Prices | Myan Market</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Prices page styles -->
+    <link rel="stylesheet" href="prices.css">
+</head>
+<body data-page="market" data-market="currency" data-cols="4">
+    <div class="phone-frame">
+    <!-- App bar with back navigation, like the app's list pages -->
+    <header class="app-bar">
+        <a class="back-btn" href="prices.html" aria-label="Back to menu"><i class="fas fa-chevron-left"></i></a>
+        <h1>Currency Prices</h1>
+        <span class="appbar-spacer"></span>
+    </header>
+    <main class="market-body">
+        <div class="status-line">
+            <span class="status-chip" id="statusChip"><i class="fas fa-satellite-dish"></i> Loading...</span>
+            <button class="refresh-btn" id="refreshBtn" type="button" aria-label="Refresh">
+                <i class="fas fa-rotate-right"></i>
+            </button>
+        </div>
+        <div class="conn-hint" id="connHint"></div>
+        <div class="date-badge" id="dateBadge"></div>
+        <div class="table-header cols-4">
+            <span>CURRENCY</span>
+            <span>UNIT</span>
+            <span>BUY</span>
+            <span>SELL</span>
+        </div>
+        <div class="price-rows" id="rows">
+            <div class="section-loading"><div class="spinner"></div></div>
+        </div>
+        <div class="stale-note" id="staleNote"></div>
+    </main>
+    <footer class="footer">
+        <p>The best app for tracking currency, gold price, petrol and diseal and vegetables.</p>
+        <div class="footer-links">
+            <a href="index.html"><i class="fas fa-download"></i> Download App</a>
+            <a href="index.html#privacy">Privacy Policy</a>
+        </div>
+        <p class="copyright">&copy; 2026 Myan Market. All rights reserved.</p>
+    </footer>
+    </div>
+    <script src="prices.js"></script>
+</body>
+</html>

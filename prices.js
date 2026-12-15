@@ -262,7 +262,12 @@
         const flags = Boolean(cfg.flag);
         const isVegetable = slug === 'vegetable';
 
-        function renderItems(items) {
+        function renderItems(allItems) {
+            // Items with no price yet (both sides zero, e.g. a fuel grade the
+            // scheduler has not fetched) are hidden entirely.
+            const items = allItems.filter(it =>
+                !(Number(it.buyPrice) === 0 && Number(it.sellPrice) === 0));
+
             rowsEl.innerHTML = items.map((item, index) => {
                 const flag = flags ? flagOf(item.name) : null;
                 const displayName = isVegetable

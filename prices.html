@@ -28,7 +28,27 @@
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e6e9ed;
+        }
+
+        /* Phone-width frame so the page renders exactly like the app's
+           mobile UI on every screen size */
+        .phone-frame {
+            max-width: 430px;
+            margin: 0 auto;
             background-color: var(--light-color);
+            box-shadow: 0 0 40px rgba(0,0,0,0.15);
+        }
+
+        @media (max-width: 480px) {
+            body {
+                background-color: var(--light-color);
+            }
+
+            .phone-frame {
+                max-width: 100%;
+                box-shadow: none;
+            }
         }
 
         .navbar {
@@ -434,6 +454,7 @@
         </div>
     </nav>
 
+    <div class="phone-frame">
     <!-- Hero Header -->
     <header class="price-hero">
         <div class="container">
@@ -458,6 +479,7 @@
             <div id="sections"></div>
         </div>
     </main>
+    </div>
 
     <!-- Footer -->
     <footer class="footer">
